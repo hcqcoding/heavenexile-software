@@ -1,2 +1,2 @@
-# \# Heaven Exile（不在仙界）
+# Heaven Exile（不在仙界）
 
