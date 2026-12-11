@@ -9,7 +9,7 @@
     <SolutionConfiguration>Debug|x64</SolutionConfiguration>
     <PackageArchitecture>x64</PackageArchitecture>
     <PackageIdentityName>86e60f72-ae8b-474c-a805-abc5978bfc1b</PackageIdentityName>
-    <PackageIdentityPublisher>CN=hcq41</PackageIdentityPublisher>
+    <PackageIdentityPublisher>CN=Heaven Exile</PackageIdentityPublisher>
     <IntermediateOutputPath>C:\Users\hcq41\source\repos\heavenexile\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\</IntermediateOutputPath>
     <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
     <PackageRegistrationPath></PackageRegistrationPath>
@@ -17,18 +17,18 @@
     <DeployOptionalPackages>false</DeployOptionalPackages>
     <WindowsSdkPath>D:\Windows Kits\10\</WindowsSdkPath>
     <LayoutDir>C:\Users\hcq41\source\repos\heavenexile\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\AppX</LayoutDir>
-    <RegisteredManifestChecksum>3C0C12EBD8EF2911D1416301ECA1BD4CE45A89D8C25D71E26EAEB163186E6F0B</RegisteredManifestChecksum>
-    <RegisteredPackageMoniker>86e60f72-ae8b-474c-a805-abc5978bfc1b_1.0.0.0_x64__7zscagt5qr5ea</RegisteredPackageMoniker>
-    <RegisteredUserModeAppID>86e60f72-ae8b-474c-a805-abc5978bfc1b_7zscagt5qr5ea!App</RegisteredUserModeAppID>
+    <RegisteredManifestChecksum>1597B9CCD7E27421270D6CDE9A68EAA9D98EE33EBEDBBBEF5148BCB03863CDCB</RegisteredManifestChecksum>
+    <RegisteredPackageMoniker>86e60f72-ae8b-474c-a805-abc5978bfc1b_1.0.0.0_x64__rq958c26qmrba</RegisteredPackageMoniker>
+    <RegisteredUserModeAppID>86e60f72-ae8b-474c-a805-abc5978bfc1b_rq958c26qmrba!App</RegisteredUserModeAppID>
     <RegisteredPackageID>86e60f72-ae8b-474c-a805-abc5978bfc1b</RegisteredPackageID>
-    <RegisteredPackagePublisher>CN=hcq41</RegisteredPackagePublisher>
+    <RegisteredPackagePublisher>CN=Heaven Exile</RegisteredPackagePublisher>
     <RegisteredVersion>1.0.0.0</RegisteredVersion>
   </PropertyGroup>
   <ItemGroup>
     <AppXManifest Include="C:\Users\hcq41\source\repos\heavenexile\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2026-12-11T11:17:39.408</Modified>
+      <Modified>2026-12-11T12:28:37.760</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
@@ -38,11 +38,11 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\apphost.exe">
       <PackagePath>heavenexile.exe</PackagePath>
-      <Modified>2026-12-11T11:17:39.020</Modified>
+      <Modified>2026-12-11T12:28:36.652</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\heavenexile.dll">
       <PackagePath>heavenexile.dll</PackagePath>
-      <Modified>2026-12-11T11:17:39.013</Modified>
+      <Modified>2026-12-11T12:28:36.644</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\.nuget\packages\microsoft.netcore.app.runtime.win-x64\10.0.16\runtimes\win-x64\lib\net10.0\Microsoft.CSharp.dll">
       <PackagePath>Microsoft.CSharp.dll</PackagePath>
@@ -966,7 +966,7 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\heavenexile.deps.json">
       <PackagePath>heavenexile.deps.json</PackagePath>
-      <Modified>2026-12-11T11:14:52.438</Modified>
+      <Modified>2026-12-11T12:28:37.185</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\heavenexile.runtimeconfig.dev.json">
       <PackagePath>heavenexile.runtimeconfig.dev.json</PackagePath>
@@ -978,35 +978,35 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\Assets\LockScreenLogo.scale-200.png">
       <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
-      <Modified>2026-11-21T10:50:38.425</Modified>
+      <Modified>2026-12-11T12:23:12.282</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\Assets\SplashScreen.scale-200.png">
       <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
-      <Modified>2026-11-21T10:50:38.426</Modified>
+      <Modified>2026-12-11T12:24:16.432</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\Assets\Square150x150Logo.scale-200.png">
       <PackagePath>Assets\Square150x150Logo.scale-200.png</PackagePath>
-      <Modified>2026-11-21T10:50:38.426</Modified>
+      <Modified>2026-12-11T12:26:34.119</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\Assets\Square44x44Logo.scale-200.png">
       <PackagePath>Assets\Square44x44Logo.scale-200.png</PackagePath>
-      <Modified>2026-11-21T10:50:38.426</Modified>
+      <Modified>2026-12-11T12:25:39.757</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
       <PackagePath>Assets\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
-      <Modified>2026-11-21T10:50:38.427</Modified>
+      <Modified>2026-12-11T12:27:15.286</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png">
       <PackagePath>Assets\Square44x44Logo.targetsize-48_altform-lightunplated.png</PackagePath>
-      <Modified>2026-11-21T10:50:38.427</Modified>
+      <Modified>2026-12-11T12:27:45.698</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\Assets\StoreLogo.png">
       <PackagePath>Assets\StoreLogo.png</PackagePath>
-      <Modified>2026-11-21T10:50:38.427</Modified>
+      <Modified>2026-12-11T12:28:23.422</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\Assets\Wide310x150Logo.scale-200.png">
       <PackagePath>Assets\Wide310x150Logo.scale-200.png</PackagePath>
-      <Modified>2026-11-21T10:50:38.428</Modified>
+      <Modified>2026-12-11T12:24:47.081</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\.nuget\packages\microsoft.web.webview2\1.0.3719.77\build\..\lib\Microsoft.Web.WebView2.Core.winmd">
       <PackagePath>Microsoft.Web.WebView2.Core.winmd</PackagePath>
@@ -1014,7 +1014,7 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\bin\x64\Debug\net10.0-windows10.0.26100.0\win-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2026-12-11T11:17:39.267</Modified>
+      <Modified>2026-12-11T12:28:37.555</Modified>
     </AppxPackagedFile>
   </ItemGroup>
   <ItemGroup>

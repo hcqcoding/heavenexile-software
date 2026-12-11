@@ -9,7 +9,7 @@
     <SolutionConfiguration>Debug|x64</SolutionConfiguration>
     <PackageArchitecture>x64</PackageArchitecture>
     <PackageIdentityName>86e60f72-ae8b-474c-a805-abc5978bfc1b</PackageIdentityName>
-    <PackageIdentityPublisher>CN=hcq41</PackageIdentityPublisher>
+    <PackageIdentityPublisher>CN=Heaven Exile</PackageIdentityPublisher>
     <IntermediateOutputPath>C:\Users\hcq41\source\repos\heavenexile\obj\x64\Debug\net10.0-windows10.0.26100.0\win-x64\</IntermediateOutputPath>
     <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
     <PackageRegistrationPath></PackageRegistrationPath>

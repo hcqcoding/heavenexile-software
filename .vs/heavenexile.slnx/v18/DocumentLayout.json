@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{463EE010-3377-4E82-A48C-97CB50FBA575}|heavenexile.csproj|c:\\users\\hcq41\\source\\repos\\heavenexile\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{463EE010-3377-4E82-A48C-97CB50FBA575}|heavenexile.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{32CB4CC4-13E0-A5EE-A4C2-18FAD6E1F5A3}|heavenexile.csproj|c:\\users\\hcq41\\source\\repos\\heavenexile\\heavenexile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{32CB4CC4-13E0-A5EE-A4C2-18FAD6E1F5A3}|heavenexile.csproj|solutionrelative:heavenexile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{463EE010-3377-4E82-A48C-97CB50FBA575}|heavenexile.csproj|c:\\users\\hcq41\\source\\repos\\heavenexile\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{463EE010-3377-4E82-A48C-97CB50FBA575}|heavenexile.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{32CB4CC4-13E0-A5EE-A4C2-18FAD6E1F5A3}|heavenexile.csproj|c:\\users\\hcq41\\source\\repos\\heavenexile\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32CB4CC4-13E0-A5EE-A4C2-18FAD6E1F5A3}|heavenexile.csproj|solutionrelative:app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,33 +18,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-11T11:16:29.881Z",
+              "Title": "heavenexile",
+              "DocumentMoniker": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\heavenexile.csproj",
+              "RelativeDocumentMoniker": "heavenexile.csproj",
+              "ToolTip": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\heavenexile.csproj",
+              "RelativeToolTip": "heavenexile.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-11T12:18:51.977Z",
               "EditorCaption": "",
-              "OwnerCaption": "%2"
+              "OwnerCaption": "heavenexile"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\MainWindow.xaml.cs",
-              "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\App.xaml.cs",
+              "RelativeDocumentMoniker": "App.xaml.cs",
+              "ToolTip": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\App.xaml.cs",
+              "RelativeToolTip": "App.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-11T11:13:51.533Z",
+              "WhenOpened": "2026-12-11T11:51:55.658Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

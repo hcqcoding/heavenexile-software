@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("heavenexile")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e5e04217534c20dd405755d72898651daa594d7")]
 [assembly: System.Reflection.AssemblyProductAttribute("heavenexile")]
 [assembly: System.Reflection.AssemblyTitleAttribute("heavenexile")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
