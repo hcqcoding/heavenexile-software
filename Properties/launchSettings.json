@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "heavenexile (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "heavenexile (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
