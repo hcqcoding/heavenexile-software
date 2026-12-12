@@ -234,7 +234,10 @@
             "d:\\windows kits\\10\\include\\10.0.26100.0\\um\\winsvc.h",
             "d:\\windows kits\\10\\include\\10.0.26100.0\\um\\mcx.h",
             "d:\\windows kits\\10\\include\\10.0.26100.0\\um\\imm.h",
-            "d:\\windows kits\\10\\include\\10.0.26100.0\\um\\ime_cmodes.h"
+            "d:\\windows kits\\10\\include\\10.0.26100.0\\um\\ime_cmodes.h",
+            "d:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\stdio.h",
+            "d:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_wstdio.h",
+            "d:\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\corecrt_stdio_config.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

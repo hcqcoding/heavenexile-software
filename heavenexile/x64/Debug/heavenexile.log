@@ -1,40 +1,5 @@
-﻿  main.cpp
+﻿  main.c
 C:\Users\hcq41\source\repos\heavenexile\pridef.h(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
-  (编译源文件“main.cpp”)
+  (编译源文件“main.c”)
   
-C:\Users\hcq41\source\repos\heavenexile\main.cpp(20,24): error C2440: “=”: 无法从“const char [14]”转换为“LPCWSTR”
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(20,24):
-      指向的类型不相关; 转换需要 reinterpret_cast、C 样式强制转换或带圆括号的函数样式强制转换
-  
-C:\Users\hcq41\source\repos\heavenexile\main.cpp(25,9): error C2664: “int MessageBoxW(HWND,LPCWSTR,LPCWSTR,UINT)”: 无法将参数 2 从“const char [16]”转换为“LPCWSTR”
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(25,26):
-      指向的类型不相关; 转换需要 reinterpret_cast、C 样式强制转换或带圆括号的函数样式强制转换
-      D:\Windows Kits\10\Include\10.0.26100.0\um\winuser.h(9342,1):
-      参见“MessageBoxW”的声明
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(25,9):
-      尝试匹配参数列表“(int, const char [16], const char [5], long)”时
-  
-C:\Users\hcq41\source\repos\heavenexile\main.cpp(30,17): error C2664: “HWND CreateWindowExW(DWORD,LPCWSTR,LPCWSTR,DWORD,int,int,int,int,HWND,HMENU,HINSTANCE,LPVOID)”: 无法将参数 2 从“const char [14]”转换为“LPCWSTR”
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(32,9):
-      指向的类型不相关; 转换需要 reinterpret_cast、C 样式强制转换或带圆括号的函数样式强制转换
-      D:\Windows Kits\10\Include\10.0.26100.0\um\winuser.h(4445,1):
-      参见“CreateWindowExW”的声明
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(30,17):
-      尝试匹配参数列表“(int, const char [14], const char [21], long, int, int, int, int, int, int, HINSTANCE, int)”时
-  
-C:\Users\hcq41\source\repos\heavenexile\main.cpp(44,9): error C2664: “int MessageBoxW(HWND,LPCWSTR,LPCWSTR,UINT)”: 无法将参数 2 从“const char [14]”转换为“LPCWSTR”
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(44,26):
-      指向的类型不相关; 转换需要 reinterpret_cast、C 样式强制转换或带圆括号的函数样式强制转换
-      D:\Windows Kits\10\Include\10.0.26100.0\um\winuser.h(9342,1):
-      参见“MessageBoxW”的声明
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(44,9):
-      尝试匹配参数列表“(int, const char [14], const char [5], long)”时
-  
-C:\Users\hcq41\source\repos\heavenexile\main.cpp(70,9): error C2664: “BOOL TextOutW(HDC,int,int,LPCWSTR,int)”: 无法将参数 4 从“const char [18]”转换为“LPCWSTR”
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(70,32):
-      指向的类型不相关; 转换需要 reinterpret_cast、C 样式强制转换或带圆括号的函数样式强制转换
-      D:\Windows Kits\10\Include\10.0.26100.0\um\wingdi.h(5225,25):
-      参见“TextOutW”的声明
-      C:\Users\hcq41\source\repos\heavenexile\main.cpp(70,9):
-      尝试匹配参数列表“(HDC, int, int, const char [18], int)”时
-  
+  heavenexile.vcxproj -> C:\Users\hcq41\source\repos\heavenexile\x64\Debug\heavenexile.exe

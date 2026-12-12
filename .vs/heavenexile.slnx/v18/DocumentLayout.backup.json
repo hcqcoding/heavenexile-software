@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{87D6CD70-EDF2-4781-B139-8BCF010B0D1E}|heavenexile.vcxproj|C:\\Users\\hcq41\\source\\repos\\heavenexile\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{87D6CD70-EDF2-4781-B139-8BCF010B0D1E}|heavenexile.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{87D6CD70-EDF2-4781-B139-8BCF010B0D1E}|heavenexile.vcxproj|C:\\Users\\hcq41\\source\\repos\\heavenexile\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{87D6CD70-EDF2-4781-B139-8BCF010B0D1E}|heavenexile.vcxproj|solutionrelative:main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87D6CD70-EDF2-4781-B139-8BCF010B0D1E}|heavenexile.vcxproj|C:\\Users\\hcq41\\source\\repos\\heavenexile\\pridef.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{87D6CD70-EDF2-4781-B139-8BCF010B0D1E}|heavenexile.vcxproj|solutionrelative:pridef.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "pridef.h",
+              "DocumentMoniker": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\pridef.h",
+              "RelativeDocumentMoniker": "pridef.h",
+              "ToolTip": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\pridef.h",
+              "RelativeToolTip": "pridef.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-12T11:58:21.895Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
@@ -23,13 +41,13 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "main.cpp",
-              "DocumentMoniker": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\main.cpp",
-              "RelativeDocumentMoniker": "main.cpp",
-              "ToolTip": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\main.cpp*",
-              "RelativeToolTip": "main.cpp*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\main.c",
+              "RelativeDocumentMoniker": "main.c",
+              "ToolTip": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\main.c",
+              "RelativeToolTip": "main.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2026-12-11T14:20:18.28Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"

@@ -1,4 +1,5 @@
 #include<windows.h>
+#include<stdio.h>
 
 // 获取最高线程运行优先级
 DWORD WINAPI high_priority_thread(LPVOID lpParam) {
