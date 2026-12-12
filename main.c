@@ -1,5 +1,6 @@
 ﻿#include<windows.h>
 #include"pridef.h"
+#include"resource.h"
 
 LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam);
 
@@ -22,6 +23,8 @@ int WINAPI wWinMain(
     wc.lpszClassName = CLASS_NAME;
     wc.hCursor = LoadCursorW(NULL, IDC_ARROW);
     wc.hbrBackground = (HBRUSH)(COLOR_WINDOW + 1);
+    //wc.hIcon = LoadIcon(NULL, IDI_APPLICATION);
+    wc.hIcon = LoadIcon(hInstance, MAKEINTRESOURCE(IDI_ICON1));
 
     if (!RegisterClassW(&wc))
     {
@@ -32,7 +35,7 @@ int WINAPI wWinMain(
     HWND hwnd = CreateWindowExW(
         0,
         CLASS_NAME,
-        L"窗口生成测试",
+        L"Heaven Exile",
         WS_OVERLAPPEDWINDOW,
         CW_USEDEFAULT,
         CW_USEDEFAULT,

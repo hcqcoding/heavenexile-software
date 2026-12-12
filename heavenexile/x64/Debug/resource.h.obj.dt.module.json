@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "heavenexile\\x64\\Debug\\resource.obj",
+            "outputs": [
+                "heavenexile\\x64\\Debug\\resource.h.obj.dt.module.json",
+                "heavenexile\\x64\\Debug\\resource.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
