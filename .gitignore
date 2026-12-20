@@ -1,0 +1,45 @@
+# ===== Visual Studio 缓存与用户配置 =====
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.ipch
+ipch/
+
+# ===== 编译输出 =====
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Oo]ut/
+[Bb]ld/
+
+# ===== 编译产物 =====
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.a
+*.o
+*.pch
+*.aps
+
+# ===== NuGet 包缓存 =====
+packages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# ===== 系统/临时文件 =====
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
