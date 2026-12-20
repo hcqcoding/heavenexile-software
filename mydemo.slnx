@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="mydemo (Package)/mydemo (Package).wapproj" Type="c7167f0d-bc9f-4e6e-afe1-012c56b48db5">
+    <Deploy />
+  </Project>
+  <Project Path="mydemo/mydemo.vcxproj" Id="e1f9cc50-e811-46e3-b728-3ec6c5b567b9" />
+</Solution>

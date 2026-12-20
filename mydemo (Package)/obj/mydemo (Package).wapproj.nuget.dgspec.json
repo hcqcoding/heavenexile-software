@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj": {}
+  },
+  "projects": {
+    "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj",
+        "projectName": "mydemo (Package)",
+        "projectPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj",
+        "packagesPath": "C:\\Users\\hcq41\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\obj\\",
+        "projectStyle": "PackageReference",
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "D:\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\hcq41\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net451"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net451": {
+            "framework": "uap10.0.17763",
+            "targetAlias": "net451",
+            "projectReferences": {
+              "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj": {
+                "projectPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net451": {
+          "framework": "uap10.0.17763",
+          "targetAlias": "net451",
+          "dependencies": {
+            "Microsoft.Windows.SDK.BuildTools": {
+              "target": "Package",
+              "version": "[10.0.28000.3231, )"
+            },
+            "Microsoft.WindowsAppSDK": {
+              "target": "Package",
+              "version": "[2.7.2, )"
+            }
+          },
+          "imports": [
+            "netcoreapp3.1",
+            "netcoreapp3.0",
+            "netcoreapp2.0",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481",
+            "net11.0-windows10.0.26100",
+            "net461"
+          ],
+          "assetTargetFallback": true,
+          "warn": true
+        }
+      },
+      "runtimes": {
+        "win10-arm": {
+          "#import": []
+        },
+        "win10-arm-aot": {
+          "#import": []
+        },
+        "win10-arm64-aot": {
+          "#import": []
+        },
+        "win10-x64": {
+          "#import": []
+        },
+        "win10-x64-aot": {
+          "#import": []
+        },
+        "win10-x86": {
+          "#import": []
+        },
+        "win10-x86-aot": {
+          "#import": []
+        }
+      }
+    },
+    "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj",
+        "projectName": "mydemo",
+        "projectPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "native": {
+            "framework": "native",
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "native": {
+          "framework": "native"
+        }
+      }
+    }
+  }
+}
