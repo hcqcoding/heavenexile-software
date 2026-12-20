@@ -1,0 +1,32 @@
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\App.xbf
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\MainWindow.xbf
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\Microsoft.Web.WebView2.Core.dll
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\Microsoft.Web.WebView2.Core.winmd
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\mydemo.exe
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\mydemo.pdb
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\resources.pri
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\AppxManifest.xml
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\mydemo (Package).build.appxrecipe
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\bin\x64\Debug\Microsoft.Web.WebView2.Core.Projection.dll
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\mydemo (Package).wapproj.AssemblyReference.cache
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\mydemo (Package).wapproj.CoreCompileInputs.cache
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\mydemo (.5426650A.Up2Date
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\mydemo.pri.xml
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\priconfig.xml
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\priconfig.xml.intermediate
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\unfiltered.layout.resfiles
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\unfiltered.layout.resfiles.intermediate
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\filtered.layout.resfiles
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\filtered.layout.resfiles.intermediate
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\excluded.layout.resfiles
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\excluded.layout.resfiles.intermediate
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\resources.resfiles
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\resources.resfiles.intermediate
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\pri.resfiles
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\pri.resfiles.intermediate
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\qualifiers.txt
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\qualifiers.txt.intermediate
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\MultipleQualifiersPerDimensionFound.txt
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\ProjectArchitectures.txt
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\.winmd_cache\$Microsoft.Web.WebView2.Core.winmd_639039823460000000.json
+C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo (Package)\obj\x64\Debug\mydemo (Package).wapproj.LastBuild.txt

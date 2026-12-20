@@ -16,7 +16,7 @@
             VerticalAlignment="Center"
         />
         <Button
-            HorizontalAlignment="Right"
+            HorizontalAlignment="Left"
             Margin="100,10,5,15">
             test1
         </Button>

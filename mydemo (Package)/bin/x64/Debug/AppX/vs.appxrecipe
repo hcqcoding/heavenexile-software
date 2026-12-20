@@ -28,7 +28,7 @@
     <AppXManifest Include="C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo %28Package%29\bin\x64\Debug\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2026-12-20T08:11:27.948</Modified>
+      <Modified>2026-12-20T10:28:23.098</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
@@ -46,11 +46,11 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\mydemo\x64\Debug\mydemo\App.xbf">
       <PackagePath>App.xbf</PackagePath>
-      <Modified>2026-12-20T06:13:01.391</Modified>
+      <Modified>2026-12-20T10:27:45.996</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\mydemo\x64\Debug\mydemo\MainWindow.xbf">
       <PackagePath>MainWindow.xbf</PackagePath>
-      <Modified>2026-12-20T08:11:18.350</Modified>
+      <Modified>2026-12-20T10:28:22.720</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo %28Package%29\Images\SplashScreen.scale-200.png">
       <PackagePath>Images\SplashScreen.scale-200.png</PackagePath>
@@ -93,11 +93,11 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\mydemo\mydemo %28Package%29\bin\x64\Debug\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2026-12-20T08:11:27.397</Modified>
+      <Modified>2026-12-20T10:27:55.758</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\hcq41\source\repos\heavenexile\mydemo\x64\Debug\mydemo\mydemo.exe">
       <PackagePath>mydemo.exe</PackagePath>
-      <Modified>2026-12-20T08:11:19.863</Modified>
+      <Modified>2026-12-20T10:27:52.855</Modified>
     </AppxPackagedFile>
   </ItemGroup>
   <ItemGroup>
