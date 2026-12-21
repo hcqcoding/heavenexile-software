@@ -1,21 +1,21 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj": {}
+    "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj": {}
   },
   "projects": {
-    "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj": {
+    "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj",
+        "projectUniqueName": "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj",
         "projectName": "mydemo (Package)",
-        "projectPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj",
+        "projectPath": "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo (Package)\\mydemo (Package).wapproj",
         "packagesPath": "C:\\Users\\hcq41\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo (Package)\\obj\\",
+        "outputPath": "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo (Package)\\obj\\",
         "projectStyle": "PackageReference",
         "UsingMicrosoftNETSdk": false,
         "fallbackFolders": [
-          "D:\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
           "C:\\Users\\hcq41\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -34,8 +34,8 @@
             "framework": "uap10.0.17763",
             "targetAlias": "net451",
             "projectReferences": {
-              "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj": {
-                "projectPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj"
+              "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo\\mydemo.vcxproj": {
+                "projectPath": "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo\\mydemo.vcxproj"
               }
             }
           }
@@ -102,11 +102,11 @@
         }
       }
     },
-    "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj": {
+    "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo\\mydemo.vcxproj": {
       "restore": {
-        "projectUniqueName": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj",
+        "projectUniqueName": "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo\\mydemo.vcxproj",
         "projectName": "mydemo",
-        "projectPath": "C:\\Users\\hcq41\\source\\repos\\heavenexile\\mydemo\\mydemo\\mydemo.vcxproj",
+        "projectPath": "C:\\Users\\hcq41\\source\\repos\\mydemo\\mydemo\\mydemo.vcxproj",
         "UsingMicrosoftNETSdk": false,
         "frameworks": {
           "native": {

@@ -1,4 +1,4 @@
-#include<thread>
+﻿#include<thread>
 #include<Windows.h>
 #include"estthr.h"
 
